@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C35" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0.18" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowIndigo" cx="0.86" cy="0.78" r="0.52">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#7DD3FC" />
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+
+    <linearGradient id="topHighlight" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.65" />
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.11" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="879" height="219" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="880" height="220" fill="url(#bgGrad)" />
+    <rect width="880" height="220" fill="url(#dotGrid)" />
+    <rect width="880" height="220" fill="url(#glowCyan)" />
+    <rect width="880" height="220" fill="url(#glowIndigo)" />
+
+    <!-- Subtle top sheen line -->
+    <rect x="0" y="0" width="880" height="2" fill="url(#topHighlight)" />
+
+    <!-- Left Content -->
+    <g transform="translate(46, 36)">
+      <!-- Location Pill -->
+      <rect x="0" y="0" width="152" height="26" rx="13" fill="#0F172A" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <circle cx="15" cy="13" r="4" fill="#38BDF8" fill-opacity="0.28" />
+      <circle cx="15" cy="13" r="2.2" fill="#38BDF8" />
+      <text x="27" y="17" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#CBD5E1">İZMİR, TÜRKİYE</text>
+
+      <!-- Name -->
+      <text x="0" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)">Berzan Erdal</text>
+
+      <!-- Role with vertical accent bar -->
+      <rect x="1" y="99" width="3.5" height="22" rx="1.75" fill="url(#accentBar)" />
+      <text x="14" y="116" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#E2E8F0">Bilgisayar Mühendisi</text>
+
+      <!-- Tagline -->
+      <text x="1" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">Full-Stack Web  ·  Cross-Platform Mobil  ·  Yapay Zeka</text>
+    </g>
+
+    <!-- Right Glass Code Window -->
+    <g transform="translate(508, 28)">
+      <!-- Subtle outer glow frame -->
+      <rect x="-1" y="-1" width="330" height="166" rx="13" fill="#38BDF8" fill-opacity="0.06" />
+      <!-- Window surface -->
+      <rect x="0" y="0" width="328" height="164" rx="12" fill="#0D1117" fill-opacity="0.92" stroke="#1E293B" stroke-width="1" />
+      <!-- Title bar separator -->
+      <line x1="0" y1="30" x2="328" y2="30" stroke="#1E293B" stroke-width="1" />
+      <!-- Traffic light dots -->
+      <circle cx="16" cy="15" r="4.5" fill="#EF4444" fill-opacity="0.88" />
+      <circle cx="31" cy="15" r="4.5" fill="#F59E0B" fill-opacity="0.88" />
+      <circle cx="46" cy="15" r="4.5" fill="#22C55E" fill-opacity="0.88" />
+      <!-- File name -->
+      <text x="312" y="19" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" fill="#64748B">berzan.ts</text>
+
+      <!-- Code Lines -->
+      <g font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.2">
+        <text x="18" y="56">
+          <tspan fill="#818CF8">const </tspan>
+          <tspan fill="#38BDF8">developer</tspan>
+          <tspan fill="#94A3B8"> = {</tspan>
+        </text>
+        <text x="34" y="76">
+          <tspan fill="#CBD5E1">name</tspan>
+          <tspan fill="#94A3B8">: </tspan>
+          <tspan fill="#86EFAC">"Berzan Erdal"</tspan>
+          <tspan fill="#94A3B8">,</tspan>
+        </text>
+        <text x="34" y="96">
+          <tspan fill="#CBD5E1">focus</tspan>
+          <tspan fill="#94A3B8">: [</tspan>
+          <tspan fill="#86EFAC">"Web"</tspan>
+          <tspan fill="#94A3B8">, </tspan>
+          <tspan fill="#86EFAC">"Mobile"</tspan>
+          <tspan fill="#94A3B8">, </tspan>
+          <tspan fill="#86EFAC">"AI"</tspan>
+          <tspan fill="#94A3B8">],</tspan>
+        </text>
+        <text x="34" y="116">
+          <tspan fill="#CBD5E1">builds</tspan>
+          <tspan fill="#94A3B8">: [</tspan>
+          <tspan fill="#86EFAC">"ERP"</tspan>
+          <tspan fill="#94A3B8">, </tspan>
+          <tspan fill="#86EFAC">"Apps"</tspan>
+          <tspan fill="#94A3B8">, </tspan>
+          <tspan fill="#86EFAC">"Games"</tspan>
+          <tspan fill="#94A3B8">],</tspan>
+        </text>
+        <text x="34" y="136">
+          <tspan fill="#CBD5E1">location</tspan>
+          <tspan fill="#94A3B8">: </tspan>
+          <tspan fill="#86EFAC">"İzmir, TR"</tspan>
+        </text>
+        <text x="18" y="153">
+          <tspan fill="#94A3B8">};</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="879" height="219" rx="16" stroke="#1E293B" stroke-width="1" />
+</svg>
